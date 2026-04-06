@@ -6,14 +6,73 @@
   <title>Document</title>
   <link rel="stylesheet" href="bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-</head>
-<body>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
-    <div class="container">
-      <a href="#" class="navbar-brand fw-bold">
-        <img src="asset/png_logo-removebg-preview.png" alt="logo" width="40"> SMPN 2 Tengaran
-      </a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <style>
+         .hero {
+           background-image: url("asset/WhatsApp\ Image\ 2026-03-10\ at\ 09.06.21.jpeg");
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+        }
 
+        .header {
+          z-index: 1000;
+        }
+
+        .nav {
+          position: static;
+        }
+
+        .body {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .overlay {
+             background-color: rgba(0, 0, 0, 0.7);
+            min-height: 100vh;
+        }
+
+        .font-card {
+            font-size: 36px;
+        }
+
+        .card-body h5 {
+            font-size: 18px;
+            margin-bottom: 4px;
+            letter-spacing: 0;
+        }
+
+        .banner-statistik {
+            background-color: #38bdf8; 
+            color: white;
+            padding: 4rem 0; 
+            margin-top: 3rem;
+            margin-bottom: 3rem;
+            overflow: hidden; 
+        }
+        .icon-stat {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 10px;
+        }
+
+        .icon-alasan {
+        width: 55px;
+        height: 55px;
+        color: #0d6efd; 
+        flex-shrink: 0; 
+    }
+    </style>
+</head>
+
+<body>
+  <header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary shadow">
+    <div class="container">
+      <a href="#" class="navbar-brand fw-bold d-flex align-items-center">
+    <img src="asset/png_logo-removebg-preview.png" alt="Logo" width="50" class="me-2">
+    SMPN 2 Tengaran
+</a>
       <button
       class="navbar-toggler"
       type="button"
@@ -22,13 +81,14 @@
       aria-controls="navbarNav"
       aria-expanded="false"
       aria-label="Toggle navigation">
+      
       <span class="navbar-toggler-icon"></span>
     </button>
 
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item">
-          <a href="#" class="nav-link">Beranda</a>
+          <a class="nav-link active" aria-current="page" href="#">Beranda</a>
         </li>
         <li class="nav-item">
           <a href="#" class="nav-link">Tentang Kami</a>
@@ -39,9 +99,425 @@
         <li class="nav-item">
           <a href="#" class="nav-link">Kontak</a>
         </li>
+    </div>
+    </div>
+        </li>
       </ul>
+      
     </div>
     </div>
   </nav>
+  </header>
+
+  <!-- Hero Section  -->
+      <div class="hero">
+        <div
+            class="overlay d-flex justify-content-center align-items-center text-center">
+            <div class="text-white">
+                <h1 class="display-3 fw-bold">SMP NEGERI 2 TENGARAN</h1>
+                <p class="fs-9">Belajar di SMP Negeri 2 Tengaran lebih seru dan menyenangkan.</p>
+                <button class="btn btn-primary btn">Lihat Tabel</button>
+
+                <button type="button" class="btn btn-outline-light position-relative">
+                Inbox
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                 Baru
+                <span class="visually-hidden">unread messages</span>
+                 </span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+  </br>
+
+
+   <!-- Breadcrumb  -->
+     <div class="container mt-4">
+        <div class="bg-white p-3 rounded-4 shadow-sm border align-items-center">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="#">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">Dashboard</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">Visi Misi</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">Jurusan</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">Data Siswa 2026</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<br/>
+
+<div class="container my-5 pt-3">
+        <h3 class="text-center fw-bold mb-5">Mengapa SMP Digital</h3>
+        
+        <div class="row justify-content-center mb-4">
+            <div class="col-md-4 d-flex align-items-start mb-4 mb-md-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-mortarboard-fill icon-alasan me-3" viewBox="0 0 16 16"><path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/><path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/></svg>
+                <div>
+                    <h5 class="fw-bold mb-1">Lulusan</h5>
+                    <p class="small text-muted mb-0">SMK Digital meluluskan banyak siswa yang tak hanya bekerja namun juga berwirausaha dan sekolah tinggi.</p>
+                </div>
+            </div>
+            <div class="col-md-4 d-flex align-items-start mb-4 mb-md-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-award-fill icon-alasan me-3" viewBox="0 0 16 16"><path d="m8 0 1.669.864 1.858.282.842 1.68 1.337 1.32L13.4 6l.306 1.854-1.337 1.32-.842 1.68-1.858.282L8 12l-1.669-.864-1.858-.282-.842-1.68-1.337-1.32L2.6 6l-.306-1.854 1.337-1.32.842-1.68L6.331.864z"/><path d="M4 11.794V16l4-1 4 1v-4.206l-2.018.306L8 13.126 6.018 12.1z"/></svg>
+                <div>
+                    <h5 class="fw-bold mb-1">Prestasi</h5>
+                    <p class="small text-muted mb-0">SMK Digital mendapat beberapa prestasi baik dari tingkat lokal sampai internasional.</p>
+                </div>
+            </div>
+            <div class="col-md-4 d-flex align-items-start">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-building-fill icon-alasan me-3" viewBox="0 0 16 16"><path d="M3 0a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h3v-3.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V16h3a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1zm1 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5M4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5m2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5m2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5"/></svg>
+                <div>
+                    <h5 class="fw-bold mb-1">Fasilitas</h5>
+                    <p class="small text-muted mb-0">SMK Digital memiliki lingkungan belajar yang nyaman serta kelengkapan sarana dan prasarana.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-4 d-flex align-items-start mb-4 mb-md-0">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-book-half icon-alasan me-3" viewBox="0 0 16 16"><path d="M8.5 2.687c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783"/></svg>
+                <div>
+                    <h5 class="fw-bold mb-1">Kurikulum</h5>
+                    <p class="small text-muted mb-0">Kurikulum SMK Digital menerapkan Kurikulum Merdeka untuk semua tingkat/kelasnya.</p>
+                </div>
+            </div>
+            <div class="col-md-4 d-flex align-items-start">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-people-fill icon-alasan me-3" viewBox="0 0 16 16"><path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></svg>
+                <div>
+                    <h5 class="fw-bold mb-1">Budaya Industri</h5>
+                    <p class="small text-muted mb-0">SMK Digital telah menerapkan beberapa budaya industri di lingkungan sekolah.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h4 class="text-center mb-4 fw-bold">Visi & Misi Lembaga</h4>
+
+  <div class="row align-items-stretch">
+
+    <!-- VISI -->
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-header bg-primary text-white text-center fw-bold">
+          VISI SEKOLAH
+        </div>
+        <div class="card-body d-flex align-items-center text-center">
+          <p class="mb-0">
+            "Menciptakan Insan Bertaqwa yang Solutif, Santun, Optimis,
+            Lugas, Terampil dan Inovatif,
+            Guna Menjunjung Martabat Bangsa."
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MISI -->
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-header bg-dark text-white text-center fw-bold">
+          MISI SEKOLAH
+        </div>
+
+        <ul class="list-group list-group-flush">
+
+          <li class="list-group-item d-flex align-items-center">
+            <span class="badge bg-primary rounded-pill me-3 px-3">01</span>
+            <span>Excelent; Meningkatkan pelayanan pembelajaran yang berpihak pada siswa</span>
+          </li>
+
+          <li class="list-group-item d-flex align-items-center">
+            <span class="badge bg-primary rounded-pill me-3 px-3">02</span>
+            <span>Smart; Mengembangkan keunggulan dengan mengedepankan sikap mandiri, kreatif dan kolaboratif sesuai dengan profil pelajar pancasila</span>
+          </li>
+
+          <li class="list-group-item d-flex align-items-center">
+            <span class="badge bg-primary rounded-pill me-3 px-3">03</span>
+            <span>Attainable;Mewujudkan sekolah sekolah sebagai wadah kreasi, inovasi untuk pengembangan ilmu pengetahuan dan teknologi</span>
+          </li>
+
+          <li class="list-group-item d-flex align-items-center">
+            <span class="badge bg-primary rounded-pill me-3 px-3">04</span>
+            <span>Timebound; Menciptakan sekolah yang menerapkan perencanaan berbasis data dan melibatkan seluruh warga sekolah</span>
+          </li>
+
+          <li class="list-group-item d-flex align-items-center">
+            <span class="badge bg-primary rounded-pill me-3 px-3">05</span>
+            <span>Actual; Mendidik dan melatih peserta didik sesuai kebutuhan dunia kerja</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container mt-4">
+        <h3 class="text-center mb-4 fw-bold">Ringkasan Angkatan per Jurusan</h3>
+        <div class="d-flex justify-content-end">
+    </div>
+    <br>
+    <div class="card-group"> <!-- Card Group -->
+      
+        <div class="card" style="width: 18rem;">
+          <div>
+            <span class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-danger">Terpopuler
+          </span>
+          </div>
+            <img src="asset/PPLG.jpeg" class="card-img-top" height="150px">
+            <div class="card-body">
+                <h5 class="card-title text-primary">PPLG</h5>
+                <p class="card-text">Pengembangan Perangakat Lunak & Gim.Fokus pada coding, web , dan mobile apps.</p>
+                <p class="card-text">
+                    <b>Siswa:</b> 120 orang</p>
+                    <p class="card-text"> <b>Lab:</b> 4 Ruangan</p>
+                    <p><span>Kuota Terisi (108/120)</span></p>
+                    <div class="progress" role="progressbar" aria-label="Success striped example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 80%"></div>
+</div>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="asset/TKJ.jpeg" class="card-img-top" height="150px">
+            <div class="card-body">
+                <h5 class="card-title text-primary">TJKT</h5> 
+                <p class="card-text">Tehnik Jaringan Komputer & Telekomunikasi.  Ahli dalam infrastruktur server dan jaringan.</p>
+                <p class="card-text">
+                    <b>Siswa:</b> 115 orang</p>
+                    <p class="card-text"> <b>Lab:</b> 3 Ruangan</p>
+                    <p><span>kuota terisi (50/95)</span></p>
+                    <div class="progress" role="progressbar" aria-label="Success striped example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%"></div>
+</div>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="asset/kuliner.jpeg" class="card-img-top" height="150px">
+            <div class="card-body">
+                <h5 class="card-title text-primary">KULINER</h5> 
+                <p class="card-text">Seni Kuliner & Tata Boga. Menciptakan tenaga profesional di bidang hospitality dan restoran.</p>
+                <p class="card-text"><b>Siswa:</b> 115 orang</p>
+                    <p class="card-text"> <b>Dapur:</b> 3 Standar Industri</p>
+                    <p><span>kuota terisi (100/135)</span></p>
+                    <div class="progress" role="progressbar" aria-label="Success striped example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 80%"></div>
+</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mt-3 justify-content-center">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="asset/busana.jpeg" class="card-img-top" height="160px">
+        <div class="card-body">
+          <h5 class="text-primary">BUSANA</h5>
+          <p>Desain dan Produksi Busana. Fokus pada kreativitas fashion dan teknik menjahit modern.</p>
+          <p><b>Siswa:</b> 90</p>
+          <p><b>Lab:</b> 2 Wokrshop</p>
+          <p><span>kuota terisi (100/100)</span></p>
+          <div class="progress" role="progressbar" aria-label="Success striped example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 100%"></div>
+</div>
+        </div>
+      </div>
+    </div>
+    
+
+    
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="asset/otomotif.jpeg" class="card-img-top" height="160px">
+        <div class="card-body">
+          <h5 class="text-primary">OTOMOTIF</h5>
+          <p>Teknik Kendaraan Ringan, Mempelajari mesin, kelistrikan mobil, dan manajemen bengkel.</p><br
+          <p><b>Siswa:</b> 130</p>
+          <p><b>Lab:</b> 1 Unit Produktif</p>
+          <p><span>kuota terisi (75/102)</span></p>
+          <div class="progress" role="progressbar" aria-label="Success striped example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 85%"></div>
+</div>
+        </div>
+      </div>
+      </div>
+    </div>
+     </div>
+
+<div class="banner-statistik shadow-sm">
+        <div class="container">
+            <div class="row text-center align-items-center justify-content-center" id="stat-row">
+                <div class="col-6 col-md-3 mb-4 mb-md-0 d-flex flex-row justify-content-center align-items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-people-fill icon-stat" viewBox="0 0 16 16"><path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></svg>
+                    <div class="text-start">
+                        <h3 class="fw-bold mb-0"><span class="counter-value" data-target="2329">2329</span></h3>
+                        <p class="small mb-0">Siswa Aktif</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 mb-4 mb-md-0 d-flex flex-row justify-content-center align-items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-star-fill icon-stat" viewBox="0 0 16 16"><path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/></svg>
+                    <div class="text-start">
+                        <h3 class="fw-bold mb-0"><span class="counter-value" data-target="93">93</span>%</h3>
+                        <p class="small mb-0">Keterserapan</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 d-flex flex-row justify-content-center align-items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-file-earmark-fill icon-stat" viewBox="0 0 16 16"><path d="M4 0h5.293A1 1 0 0 1 10 .293L13.707 4a1 1 0 0 1 .293.707V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2m5.5 1.5v2a1 1 0 0 0 1 1h2z"/></svg>
+                    <div class="text-start">
+                        <h3 class="fw-bold mb-0">A</h3>
+                        <p class="small mb-0">Akreditasi</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 d-flex flex-row justify-content-center align-items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-diagram-3-fill icon-stat" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M6 3.5A1.5 1.5 0 0 1 7.5 2h1A1.5 1.5 0 0 1 10 3.5v1A1.5 1.5 0 0 1 8.5 6v1H14a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0V8h-5v.5a.5.5 0 0 1-1 0v-1A.5.5 0 0 1 2 7h5.5V6A1.5 1.5 0 0 1 6 4.5zm-6 8A1.5 1.5 0 0 1 1.5 10h1A1.5 1.5 0 0 1 4 11.5v1A1.5 1.5 0 0 1 2.5 14h-1A1.5 1.5 0 0 1 0 12.5zm6 0A1.5 1.5 0 0 1 7.5 10h1a1.5 1.5 0 0 1 1.5 1.5v1A1.5 1.5 0 0 1 8.5 14h-1A1.5 1.5 0 0 1 6 12.5zm6 0a1.5 1.5 0 0 1 1.5-1.5h1a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-1a1.5 1.5 0 0 1-1.5-1.5z"/></svg>
+                    <div class="text-start">
+                        <h3 class="fw-bold mb-0"><span class="counter-value" data-target="130">130</span></h3>
+                        <p class="small mb-0">Mitra Kerja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+
+  <h4 class="text-center fw-bold">Tabel Data Siswa</h4>
+  <p class="text-center text-muted small">
+    Kelola status dan administrasi siswa secara real-time
+  </p>
+
+  <!-- ALERT -->
+ <div class="text-center alert alert-primary alert-dismissible fade show" role="alert">
+        <strong>Info!</strong>Klik Tombol <strong>Edit</strong> untuk mengubah data profil siswa
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    <!-- BUTTON -->
+    <div class="d-flex justify-content-end gap-2 mb-3">
+        <button class="btn btn-primary">Tambah Data Siswa</button>
+        <button class="btn btn-outline-secondary">Ekspor ke Excel</button>
+    </div>
+
+  <!-- CARD TABLE -->
+  <div class="card shadow-sm mt-3">
+    <div class="card-body p-0">
+
+      <table class="table table-bordered table-striped table-hover mb-0 text-center align-middle">
+        
+        <thead class="table-dark">
+          <tr>
+            <th>No</th>
+            <th>Foto</th>
+            <th>Nama</th>
+            <th>Kelas</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>
+              <div class="position-relative d-inline-block">
+                                    <img src="asset/Lutfi.jpeg"
+                                         class="rounded-circle border"
+                                         width="45" height="45">
+                                    <span class="position-absolute top-0 start-100 translate-middle 
+                                                 p-1 bg-success border border-light rounded-circle">
+                                    </span>
+                                </div>
+            </td>
+            <td>Lutfi</td>
+            <td>X PPLG 1</td>
+            <td>
+              <span class="badge bg-success">Aktif</span>
+            </td>
+            <td>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Hapus</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>
+              <div class="position-relative d-inline-block">
+                                    <img src="asset/Kenza2.jpeg"
+                                         class="rounded-circle border"
+                                         width="45" height="45">
+                                    <span class="position-absolute top-0 start-100 translate-middle 
+                                                 p-1 bg-warning border border-light rounded-circle">
+                                    </span>
+                                </div>
+            </td>
+            <td>Kenza</td>
+            <td>X PPLG 2</td>
+            <td>
+              <span class="badge bg-warning text-dark">Izin</span>
+            </td>
+            <td>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Hapus</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td>
+              <div class="position-relative d-inline-block">
+                                    <img src="asset/Bian.jpeg"
+                                         class="rounded-circle border"
+                                         width="45" height="45">
+                                    <span class="position-absolute top-0 start-100 translate-middle 
+                                                 p-1 bg-danger border border-light rounded-circle">
+                                    </span>
+                                </div>
+            </td>
+            <td>Bian</td>
+            <td>X PPLG 1</td>
+            <td>
+              <span class="badge bg-danger">Tidak Hadir</span>
+            </td>
+            <td>
+              <button class="btn btn-warning btn-sm">Edit</button>
+              <button class="btn btn-danger btn-sm">Hapus</button>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+  <!-- STATISTIK KEHADIRAN -->
+<div class="mt-5">
+    <div class="text-center mb-3">
+        <h3>Statistik Kehadiran</h3>
+        <p class="text-muted">Statistik Kehadiran siswa secara real-time</p>
+    </div>
+    <div class="mb-5">
+    <div class="progress" style="height: 40px;">
+        <div class="progress-bar bg-success " style="width: 33.3%">
+            Hadir 33.3%
+        </div>
+        <div class="progress-bar bg-warning text-dark" style="width: 33.3%">
+            Izin 33.3%
+        </div>
+        <div class="progress-bar" 
+             style="width: 33.3%; background: linear-gradient(45deg,#ff4fa3,#d63384);">
+            Tidak Hadir 33.3%
+        </div>
+    </div>
+</div>
+</div>
 </body>
 </html>
